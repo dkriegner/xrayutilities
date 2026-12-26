@@ -162,6 +162,13 @@ class TestMaterialsTransform(unittest.TestCase):
         stress_rev = self.p1mat.GetStress(strain)
         numpy.testing.assert_almost_equal(stress, stress_rev)
 
+    def test_predefined_CdSe(self):
+        # Freeman, Mair & Barnea, Acta Cryst. A 33, 355-359 (1977)
+        mat = xu.materials.CdSe
+        elements = {at.name for at, *_ in mat.lattice.base()}
+        self.assertEqual(elements, {"Cd", "Se"})
+        self.assertAlmostEqual(mat.density, 5665, delta=10)
+
 
 if __name__ == "__main__":
     unittest.main()
