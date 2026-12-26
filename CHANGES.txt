@@ -7,6 +7,9 @@
 * fix Gaussian and pseudo-Voigt parameter derivatives at zero peak amplitude
 * fix experimental peak widths with a missing half-maximum crossing to use
   physical positions instead of array indices
+* corrected predefined material CdSe, which was a copy of wurtzite InSb, and the
+  unit of the elastic constants of CdTe, PbTe, and PbSe
+* corrected the lattice parameters of Cr and CoO
 
 v1.8.0, 2026-07-21
 

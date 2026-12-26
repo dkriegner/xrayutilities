@@ -219,30 +219,30 @@ InSb4H = Crystal(
     ),
 )
 
-# ? Unit of elastic constants for CdTe, PbTe, PbSe ?
 PbTe = Crystal(
     "PbTe",
     SGLattice(225, 6.464, atoms=[e.Pb, e.Te], pos=["4a", "4b"]),
-    CubicElasticTensor(93.6, 7.7, 13.4),
+    CubicElasticTensor(93.6e9, 7.7e9, 13.4e9),
 )
 PbSe = Crystal(
     "PbSe",
     SGLattice(225, 6.128, atoms=[e.Pb, e.Se], pos=["4a", "4b"]),
-    CubicElasticTensor(123.7, 19.3, 15.9),
+    CubicElasticTensor(123.7e9, 19.3e9, 15.9e9),
 )
 CdTe = Crystal(
     "CdTe",
     SGLattice(216, 6.482, atoms=[e.Cd, e.Te], pos=["4a", "4c"]),
-    CubicElasticTensor(53.5, 36.7, 19.9),
+    CubicElasticTensor(53.5e9, 36.7e9, 19.9e9),
 )
+# from Acta Cryst. A 33, 355-359 (1977)
 CdSe = Crystal(
     "CdSe",
     SGLattice(
         186,
-        4.5712,
-        7.5221,
-        atoms=[e.In, e.Sb],
-        pos=[("2b", 0), ("2b", 3 / 8.0)],
+        4.299,
+        7.010,
+        atoms=[e.Cd, e.Se],
+        pos=[("2b", 0), ("2b", 0.37679)],
     ),
     HexagonalElasticTensor(7.490e10, 4.609e10, 3.926e10, 8.451e10, 1.315e10),
 )
@@ -345,7 +345,7 @@ Cr = Crystal(
     "Cr",
     SGLattice(
         229,
-        2.910,
+        2.8849,
         atoms=[
             e.Cr,
         ],
@@ -649,7 +649,7 @@ FeO = Crystal(
     "FeO", SGLattice(225, 4.332, atoms=[e.Fe, e.O], pos=["4a", "4b"])
 )
 CoO = Crystal(
-    "CoO", SGLattice(225, 4.214, atoms=[e.Co, e.O], pos=["4a", "4b"])
+    "CoO", SGLattice(225, 4.2615, atoms=[e.Co, e.O], pos=["4a", "4b"])
 )
 Fe3O4 = Crystal(
     "Fe3O4",
